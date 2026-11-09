@@ -6,6 +6,7 @@ Weekly digests of selected newsletters, built automatically every Monday by a Gi
 
 ## Editions
 
+- [2026-11-09](digests/substack-2026-11-09.md)
 - [2026-11-02](digests/substack-2026-11-02.md)
 - [2026-10-26](digests/substack-2026-10-26.md)
 - [2026-10-19](digests/substack-2026-10-19.md)
