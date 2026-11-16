@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-16",
+    "generated": "2026-11-16T11:02:10+00:00",
+    "sections": [
+      {
+        "author": "Julia de Luca — LatAm Tech Weekly",
+        "url": "https://juliadeluca.substack.com/feed",
+        "posts": [],
+        "note": "Feed unavailable (URLError)."
+      },
+      {
+        "author": "Ben's Bites",
+        "url": "https://www.bensbites.com/feed",
+        "posts": [],
+        "note": "Feed unavailable (URLError)."
+      }
+    ]
+  },
+  {
     "date": "2026-11-09",
     "generated": "2026-11-09T11:02:00+00:00",
     "sections": [
