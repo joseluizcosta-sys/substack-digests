@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-11-23",
+    "generated": "2026-11-23T11:02:00+00:00",
+    "sections": [
+      {
+        "author": "Julia de Luca — LatAm Tech Weekly",
+        "url": "https://juliadeluca.substack.com/feed",
+        "posts": [
+          {
+            "title": "LatAm Tech Weekly",
+            "url": "https://juliadeluca.substack.com/p/latam-tech-weekly-919",
+            "date": "Nov 22",
+            "iso": "2026-11-22",
+            "summary": "#262: From GTA to Anthropic’s Blockbuster IPO, why it matters for LatAm Tech, deals of the Week… and much more!"
+          }
+        ],
+        "note": null
+      },
+      {
+        "author": "Ben's Bites",
+        "url": "https://www.bensbites.com/feed",
+        "posts": [
+          {
+            "title": "My wife thinks AI is a person",
+            "url": "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
+            "date": "Nov 19",
+            "iso": "2026-11-19",
+            "summary": "which isn’t as nuts as it sounds..."
+          },
+          {
+            "title": "Productiv-icky",
+            "url": "https://www.bensbites.com/p/productiv-icky",
+            "date": "Nov 17",
+            "iso": "2026-11-17",
+            "summary": "Digging holes on the beach"
+          }
+        ],
+        "note": null
+      }
+    ]
+  },
+  {
     "date": "2026-11-16",
     "generated": "2026-11-16T11:02:10+00:00",
     "sections": [
